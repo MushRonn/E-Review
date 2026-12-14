@@ -1,0 +1,175 @@
+:root {
+    --bg: #f7f7fb;
+    --card: #fff;
+    --muted: #6b7280;
+    --text: #0f172a;
+    --line: #e5e7eb;
+    --ok: #10b981;
+    --warn: #f59e0b;
+    --err: #ef4444;
+    --link: #2563eb;
+}
+
+body {
+    font-family: 'Tenor Sans', sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 24px;
+    color: var(--text);
+}
+
+.wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    background: var(--card);
+    border-radius: 12px;
+    padding: 24px 24px 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .06);
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 28px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+input,
+select {
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    outline: none;
+    min-width: 220px;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--link);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .15);
+}
+
+.btn {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--link);
+    color: #fff;
+}
+
+.btn-warn {
+    background: var(--warn);
+    color: #111;
+}
+
+.btn-ok {
+    background: var(--ok);
+    color: #fff;
+}
+
+.btn-err {
+    background: var(--err);
+    color: #fff;
+    margin-top: -15px;
+    margin-right: -10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #fafafa;
+}
+
+.badge {
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    display: inline-block;
+}
+
+.b-active {
+    background: rgba(16, 185, 129, .12);
+    color: var(--ok);
+}
+
+.b-inactive {
+    background: rgba(239, 68, 68, .12);
+    color: var(--err);
+}
+
+.b-expired {
+    background: rgba(245, 158, 11, .12);
+    color: var(--warn);
+}
+
+.b-used {
+    background: #e5e7eb;
+    color: #111;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  grid-template-rows: auto auto;
+  gap: 8px 16px; /* Row and column spacing. */
+  align-items: center;
+  justify-content: start;
+}
+
+.actions form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.actions select {
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.actions .btn-warn,
+.actions .btn-err {
+  min-width: 110px;
+  text-align: center;
+}
+
+.actions .renew-group {
+  grid-column: span 2;
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 6px;
+}
+
+
+.back {
+    display: inline-block;
+    margin: 10px 0 0;
+    color: var(--link);
+    text-decoration: none;
+}
+
+.numonly {
+    width: 220px;
+}

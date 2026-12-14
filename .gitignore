@@ -1,0 +1,27 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Installed dependencies
+/vendor/
+/node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local database backups
+*.dump
+*.sql.bak
+
+# User-generated files
+/imgs/uploads/*
+!/imgs/uploads/.gitkeep
+/imgs/certificates/generated/*
+!/imgs/certificates/generated/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db

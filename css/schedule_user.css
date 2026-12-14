@@ -1,0 +1,33 @@
+/* User calendar. */
+.day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: 'Tenor Sans', sans-serif;
+  height: 100px;
+  padding-top: 6px;
+  transition: background 0.25s ease;
+  cursor: default;
+  overflow: visible !important;
+}
+
+.days {
+  position: relative;
+  overflow: visible !important;
+}
+
+.day:hover {
+  background: rgba(255, 255, 255, 0.04);
+  z-index: 10;
+}
+
+/* Event indicator. */
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b49aff;
+  margin-top: 6px;
+}
